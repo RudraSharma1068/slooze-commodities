@@ -6,7 +6,7 @@ dashboard, product management, and dark mode — all in Next.js 14.
 
 ## 🔗 Live Demo
 
-👉 [slooze-commodities.vercel.app](https://slooze-commodities.vercel.app)
+👉 [https://slooze-commodities-neon.vercel.app/login](https://slooze-commodities-neon.vercel.app/login)
 
 ## 🧪 Demo Credentials
 
