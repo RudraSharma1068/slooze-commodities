@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Slooze — Commodities Management System
 
-## Getting Started
+Hey! This is my submission for the Slooze frontend take-home challenge.
+I built a commodities management system with role-based access, a clean
+dashboard, product management, and dark mode — all in Next.js 14.
 
-First, run the development server:
+## 🔗 Live Demo
 
+👉 [slooze-commodities.vercel.app](https://slooze-commodities.vercel.app)
+
+## 🧪 Demo Credentials
+
+| Role         | Email                  | Password     |
+|--------------|------------------------|--------------|
+| Manager      | manager@slooze.com     | manager123   |
+| Store Keeper | keeper@slooze.com      | keeper123    |
+
+Try logging in as both — the experience is quite different. Manager gets
+the full dashboard with stats and alerts, Store Keeper only sees products.
+
+## ✨ What I Built
+
+- **Login** with validation and demo credentials shown on the page
+- **Dashboard** (Manager only) — stats cards, low stock alerts, recent activity
+- **Products page** — searchable table with add, edit and delete
+- **Add Product** — form with validation and success redirect
+- **Dark mode** — remembers your preference across refreshes
+- **Fully responsive** — works on mobile with a collapsible sidebar
+
+## 🛠️ Tech Stack
+
+Next.js 14 · TypeScript · Tailwind CSS · Heroicons · React Context · Apollo Client
+
+## 🚀 Run Locally
 ```bash
+git clone https://github.com/RudraSharma1068/slooze-commodities.git
+cd slooze-commodities
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🔒 Role-Based Access
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Feature        | Manager | Store Keeper |
+|----------------|---------|--------------|
+| Dashboard      | ✅      | ❌           |
+| View Products  | ✅      | ✅           |
+| Add / Edit     | ✅      | ✅           |
+| Delete         | ✅      | ❌           |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📌 Notes
 
-## Learn More
+- Mock users are used instead of signup since this is an internal tool
+  where accounts are provisioned by admins — not self-registered.
+- Apollo Client is fully configured with all queries ready. Connecting
+  to the real backend just means swapping mock data with Apollo hooks.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with ☕ by Rudra Sharma
